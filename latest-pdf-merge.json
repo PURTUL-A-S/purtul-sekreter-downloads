@@ -1,7 +1,7 @@
 {
-    "version":  "1.30.1",
-    "downloadUrl":  "https://github.com/PURTUL-A-S/purtul-sekreter-downloads/releases/download/v1.30.1/PurtulSekreterSetup-1.30.1.exe",
-    "sha256":  "0b66b60676b03bde236bbd28d28c3e16589fbc66d0523de1f36f76ee50a6d05e",
+    "version":  "1.38.0",
+    "downloadUrl":  "https://github.com/PURTUL-A-S/purtul-sekreter-downloads/releases/download/v1.38.0/PurtulSekreterSetup-1.38.0.exe",
+    "sha256":  "85ce8b161bca74a7add23caf57ef1feb7a97393fa60d34b6d65d3e377cd51e80",
     "mandatory":  false,
-    "releaseNotes":  "Purtul Sekreter 1.30.1: Yerel lisans kaydı Windows veri korumasıyla saklanır. Eski kayıt ilk açılışta internet üzerinden mevcut cihaz için doğrulanır; yeniden satın alma veya aktivasyon kodu gerekmez. Çevrimdışı süre ve abonelik bitiş kontrolleri iyileştirildi. Kullanım şartları güncellendi. Güncelleme indirme bağlantısı düzeltildi."
+    "releaseNotes":  "Purtul Sekreter 1.38.0\n\nYeni araçlar:\n- Markdown -\u003e PDF\n- PDF -\u003e TIFF\n- PDF Kırp\n- PDF Görsellerini Çıkar\n- PDF Eklerini Çıkar\n- QR Kod Oluştur\n- QR / Barkod Oku\n- Barkod Oluştur\n\nToplam 46 araç, 10 modül.\nPDF görsel ve ek çıkarma işlemlerindeki ilerleme bildirimi kaynaklı kapanma sorunu giderildi.\nQR ve barkod işlemleri yerel olarak yapılır. Barkod oluşturma Code 128, Code 39,\nEAN-13, EAN-8, UPC-A ve ITF türlerini destekler; PNG ve SVG çıktısı verir.\nMevcut lisansınızı yeni sürümde kullanmaya devam edebilirsiniz."
 }
