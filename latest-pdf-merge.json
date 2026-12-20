@@ -1,7 +1,7 @@
 {
-    "version":  "1.38.0",
-    "downloadUrl":  "https://github.com/PURTUL-A-S/purtul-sekreter-downloads/releases/download/v1.38.0/PurtulSekreterSetup-1.38.0.exe",
-    "sha256":  "85ce8b161bca74a7add23caf57ef1feb7a97393fa60d34b6d65d3e377cd51e80",
+    "version":  "1.40.0",
+    "downloadUrl":  "https://github.com/PURTUL-A-S/purtul-sekreter-downloads/releases/download/v1.40.0/PurtulSekreterSetup-1.40.0.exe",
+    "sha256":  "88d999ccbc99407a67d3b4f213e8c5d7cd8b7dafeb9bfb1de987455e8df7c63c",
     "mandatory":  false,
-    "releaseNotes":  "Purtul Sekreter 1.38.0\n\nYeni araçlar:\n- Markdown -\u003e PDF\n- PDF -\u003e TIFF\n- PDF Kırp\n- PDF Görsellerini Çıkar\n- PDF Eklerini Çıkar\n- QR Kod Oluştur\n- QR / Barkod Oku\n- Barkod Oluştur\n\nToplam 46 araç, 10 modül.\nPDF görsel ve ek çıkarma işlemlerindeki ilerleme bildirimi kaynaklı kapanma sorunu giderildi.\nQR ve barkod işlemleri yerel olarak yapılır. Barkod oluşturma Code 128, Code 39,\nEAN-13, EAN-8, UPC-A ve ITF türlerini destekler; PNG ve SVG çıktısı verir.\nMevcut lisansınızı yeni sürümde kullanmaya devam edebilirsiniz."
+    "releaseNotes":  "Purtul Sekreter 1.40.0\n\n• Tarayıcıdan PDF ile Windows WIA destekli cihazlardan tek tek taradığınız sayfaları sıralayıp bir PDF olarak kaydedebilirsiniz.\n• JPEG Birleştir ile fotoğrafları yan yana veya alt alta yerleştirebilirsiniz.\n• PDF araçlarına kayıpsız sıkıştırma, görsel karşılaştırma, yapısal onarım, belge bilgilerini düzenleme ve form alanlarını listeleme eklendi.\n• PDF sayfalarına kaşe veya imza görseli ekleyebilirsiniz. Bu işlem elektronik imza oluşturmaz.\n• CSV ve TSV dosyalarını Excel’e, RTF, ODS ve ODP dosyalarını PDF’ye dönüştürebilirsiniz.\n• Toplu barkod oluşturabilir, düz renkli PNG arka planlarını silebilir ve PDF veya TXT dosyalarından e-posta adreslerini çıkarabilirsiniz.\n\nTaramalar görüntü olarak kaydedilir. Metin aramak için OCR PDF aracını kullanabilirsiniz."
 }
